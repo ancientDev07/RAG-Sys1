@@ -1,0 +1,16 @@
+# requirements.txt
+# Core API & Server
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+
+# Data Validation & Configuration
+pydantic==2.7.1
+pydantic-settings==2.2.1
+PyYAML==6.0.1
+
+# Database & Async Drivers
+SQLAlchemy==2.0.30
+asyncpg==0.29.0
+
+# Caching & Redis
+redis==5.0.4
